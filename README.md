@@ -24,9 +24,9 @@ Microelectronics @ South China University of Technology (SCUT) · RISC-V · FPGA
 | Project | What it is | Verifiable evidence | Start here |
 |---|---|---|---|
 | [riscv_cnn_accelerator](https://github.com/Justin-Ju-0413/riscv_cnn_accelerator) | INT8 CNN accelerator on Hummingbird E203 via NICE. 4×4 PE, output-stationary. | RTL regression, full-SoC closure (RSTAT=320), 10-sample FPGA LeNet-5 demo; claim boundaries documented. | [docs/QUICKSTART.md](https://github.com/Justin-Ju-0413/riscv_cnn_accelerator/blob/main/docs/QUICKSTART.md) |
-| [moneynote](https://github.com/Justin-Ju-0413/moneynote) | Local-first finance PWA: natural-language entry, bill import, dedup, backup, privacy-aware AI. | Runs without an API key; import/export, recovery and dedup covered by regression tests. | [README](https://github.com/Justin-Ju-0413/moneynote#运行) |
-| [aihome](https://github.com/Justin-Ju-0413/aihome) | Local visual workspace for AGENTS.md / SKILL.md: kanban board, relationship graph, sandboxed file API. | No-setup demo workspace; Playwright API + UI coverage; path-sandboxed endpoints. | [README](https://github.com/Justin-Ju-0413/aihome#getting-started) |
-| [comfyui-amd-rocm-kit](https://github.com/Justin-Ju-0413/comfyui-amd-rocm-kit) | Reproducible Windows ROCm deployment kit for AMD RX 9070 XT, with validated workflows. | Validated Flux / LTX benchmarks on 16GB; repo checks run without a GPU. | [README](https://github.com/Justin-Ju-0413/comfyui-amd-rocm-kit#最短使用路径) |
+| [moneynote](https://github.com/Justin-Ju-0413/moneynote) | Local-first finance PWA: natural-language entry, bill import, dedup, backup, privacy-aware AI. | Runs without an API key; import/export, recovery and dedup covered by regression tests. | [README](https://github.com/Justin-Ju-0413/moneynote#-快速开始) |
+| [aihome](https://github.com/Justin-Ju-0413/aihome) | Local visual workspace for AGENTS.md / SKILL.md: kanban board, relationship graph, sandboxed file API. | No-setup demo workspace; Playwright API + UI coverage; path-sandboxed endpoints. | [README](https://github.com/Justin-Ju-0413/aihome#getting-started--快速开始) |
+| [comfyui-amd-rocm-kit](https://github.com/Justin-Ju-0413/comfyui-amd-rocm-kit) | Reproducible Windows ROCm deployment kit for AMD RX 9070 XT, with validated workflows. | Validated Flux / LTX benchmarks on 16GB; repo checks run without a GPU. | [README](https://github.com/Justin-Ju-0413/comfyui-amd-rocm-kit#quick-start--最短使用路径) |
 
 ## Historical tools / 历史工具
 
