@@ -1,6 +1,6 @@
 # Justin Ju · 巨嘉兴
 
-MPhil student in Electrical Engineering at City University of Hong Kong · [中文](./README.md)
+MPhil student in Electrical Engineering at City University of Hong Kong · [Personal website](https://justin-ju-0413.github.io/?lang=en) · [中文](./README.md)
 
 I study data movement in RISC-V accelerators. For my undergraduate project at South China University of Technology, I connected an INT8 convolution array to the Hummingbird E203. I now use Chipyard and Gemmini to trace how data moves between the host processor, on-chip memory and the compute array during inference.
 
