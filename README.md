@@ -1,6 +1,6 @@
 # 巨嘉兴 · Justin Ju
 
-香港城市大学电机工程系 MPhil 学生 · [English](./README.en.md)
+香港城市大学电机工程系 MPhil 学生 · [个人主页](https://justin-ju-0413.github.io/) · [English](./README.en.md)
 
 我研究 RISC-V 加速器上的数据搬运。在华南理工大学做毕业设计时，我把一个 INT8 卷积阵列接到了蜂鸟 E203 上。现在，我用 Chipyard 和 Gemmini 追踪推理过程中数据怎样在处理器、片上存储和计算阵列之间移动。
 
